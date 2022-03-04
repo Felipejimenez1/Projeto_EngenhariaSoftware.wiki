@@ -13,10 +13,14 @@
    Os usuários da plataforma serão pessoas que, tendo conhecimento de hardware ou não, desejam montar um computador e, também, buscam boas recomendações de produtos ou ajuda no processo. Além disso, a plataforma terá funcionários para auxiliar os clientes através de um chat online, onde podem tirar suas duvidas sobre o tema.
 
 ## Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto
-   
+   * Levantamento de requisitos
+   * Modelagem do sistema
+   * Definição de demanda
+   * Definição de arquitetura
+   * Prototipação
+   * Implementação
 
 ## Identifique os principais critérios de qualidade para o produto
    * Qualidade e simplicidade nas definições das peças
    * Qualidade no atendimento com os usuários
    * Acessível ao usuário (poucos detalhes e bem prático)
-   * 
