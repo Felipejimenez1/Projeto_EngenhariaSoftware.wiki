@@ -16,4 +16,6 @@
 
 ## Requisitos não funcionais:
 
-1. 
+1. O tempo de carregamento entre as páginas não pode ser muito longo (Máx.: 5s)
+
+2. Será uma aplicação web que deverá funcionar em todos os navegadores.
