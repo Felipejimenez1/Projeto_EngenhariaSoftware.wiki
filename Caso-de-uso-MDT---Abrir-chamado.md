@@ -6,3 +6,5 @@ Técnico - Recebe o chamado e vai até o cliente e realiza uma relatório sobre 
 
 ![](https://i.imgur.com/SBAgSy4.png)
 ![](https://i.imgur.com/LgHhLaW.png)
+![](https://i.imgur.com/4d57zsV.png)
+![](https://i.imgur.com/eYQsLor.png)
